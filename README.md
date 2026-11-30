@@ -1,5 +1,13 @@
 # Access Request
 
+## ⚠️ Disclaimer
+
+This repository is provided as an example only. It is not actively maintained, and its
+dependencies (npm packages and any bundled third-party libraries) are not monitored or
+updated for security vulnerabilities, so it may contain components with known security issues.
+Use it at your own risk, and review and update all dependencies before using any part of it
+in your own environment.
+
 A Metric Insights **Custom App** at `/p/access-request` that asks a requester the governance
 questions for one asset, records their answers as an auditable ledger, and hands the request off to
 an external approval portal via a scheduled Custom Script.
